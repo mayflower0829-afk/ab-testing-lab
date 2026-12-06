@@ -38,7 +38,7 @@ ab-testing-lab/
 ## 复现
 
 ```bash
-pip install numpy scipy matplotlib
+pip install -r requirements.txt
 python3 src/analysis.py       # 10万次级模拟，固定种子，约 1 分钟
 python3 src/build_report.py
 ```
